@@ -1,0 +1,51 @@
+POSTGRES:
+------------------------------
+
+-- Crear la base de datos
+CREATE DATABASE bd_producto;
+
+
+-- Crear la tabla "producto"
+CREATE TABLE producto (
+    idproducto SERIAL PRIMARY KEY,
+    nombre VARCHAR(50) NOT NULL,
+    precio INT
+);
+
+-- Insertar datos de ejemplo
+INSERT INTO producto (nombre, precio) VALUES
+('TEECLADO', 1212),
+('MOUSEEEE', 3232);
+
+-- Consultar los datos para verificar
+SELECT * FROM producto;
+
+----------------------------------
+
+
+MYSQL:
+
+------------------------------
+
+
+-- Crear base de datos
+CREATE DATABASE IF NOT EXISTS db_operacion;
+USE db_operacion;
+
+-- Crear tabla
+CREATE TABLE operacion (
+    idoperacion INT AUTO_INCREMENT PRIMARY KEY,
+    idcliente INT,
+    tipooperacion VARCHAR(50),
+    total INT
+);
+
+-- Insertar datos
+INSERT INTO operacion (idcliente, tipooperacion, total) VALUES
+(21, 'XCASDA', 500),
+(232, '12121', 12);
+
+select * from operacion;
+
+
+------------------------------

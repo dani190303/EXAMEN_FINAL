@@ -1,0 +1,42 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "OperacionApplication",
+            "request": "launch",
+            "mainClass": "POLYGLOT.MS.TEST.Pay.OperacionApplication",
+            "projectName": "Pay"
+        },
+        {
+            "type": "java",
+            "name": "ProductoApplication",
+            "request": "launch",
+            "mainClass": "POLYGLOT.MS.TEST.Invoice.ProductoApplication",
+            "projectName": "Invoice"
+        },
+        {
+            "type": "java",
+            "name": "PayApplication",
+            "request": "launch",
+            "mainClass": "POLYGLOT.MS.TEST.Pay.PayApplication",
+            "projectName": "Pay"
+        },
+        {
+            "type": "java",
+            "name": "InvoiceApplication",
+            "request": "launch",
+            "mainClass": "POLYGLOT.MS.TEST.Invoice.InvoiceApplication",
+            "projectName": "Invoice"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-SecurityApplication<Security>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "POLYGLOT.MS.TEST.Security.SecurityApplication",
+            "projectName": "Security",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

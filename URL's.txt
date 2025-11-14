@@ -1,0 +1,30 @@
+URLs
+----------------------------------------
+
+MsProducto:
+
+http://localhost:86/api/producto/1   ---> o Id de producto que desea modificar
+
+En el postman: CON UN PUT
+
+Y EN BODY: 
+{
+    "nombre": "ACTUALIZADOOOO BRO",
+    "precio": 322322
+}
+
+---------------------------------------------
+
+MsOperacion:
+
+POST
+http://localhost:87/api/operacion/registrar
+
+Body:
+{
+  "idcliente": 4122,
+  "tipooperacion": "asdadadad",
+  "total": 500
+}
+
+
